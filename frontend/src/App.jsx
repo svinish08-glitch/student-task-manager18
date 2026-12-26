@@ -7,7 +7,7 @@ import TaskList from "./components/TaskList";
 
 import "./App.css";
 
-const API_URL = "http://localhost:8080/api/tasks";
+const API_URL = "/api/tasks";
 
 function App() {
 
