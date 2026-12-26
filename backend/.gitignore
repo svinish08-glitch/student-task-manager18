@@ -1,0 +1,47 @@
+# ==============================
+# STUDENT TASK MANAGER
+# ==============================
+
+# FRONTEND - React / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# BACKEND - Java / Spring Boot / Gradle
+backend/build/
+backend/.gradle/
+backend/out/
+backend/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# Database backups
+*.sql
+*.sql.zip
+*.bak
